@@ -166,8 +166,51 @@ Solução 1.
 https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuSSooJYAueUABAM4zqkAmMeZJMAriQVAFcMB2AXyjjDIA6MGADCMLgGMkhGFgDK8KEilooAczQlqSEigCXBGLWGiAqkQR5qaXVnMp9SMihj6jJ9wAcTetDKE6jp4AGY4SFwELiQAjkxoUTZ2Mbok3uoAR-xsgiJgCqgk9BSKOHjaXKouZACHUHjuUg3BAG71jQyGxqYh4SpRLiIgwKJSCGhkDGJoCFJME7RQ2gDeoiQb5JTqABSYJFxMKHA4ADQkcBgHRydQAJRXh8c4ANxgm1tUe483Zxc-zyg5ykANuD2ugLe702FC++yet3OlwhiJIUgA-KCcOCETgSGsPh8wiQdlISABCAC8lJITC4ulCeCq1Du+OhhMJKgITCgXBI2gA1BcSEKpG8ORsAL7rCVcnl8wUXcWbaXSsBSSRkAho2ZkmlVADuJBmcwWdhgyx2dyhGq4FGQQgQMA0pN1QlhuwArOcAEx3a3qzUwB1Ol1qObu7ZQHbekg+84AZn9LyAA
 
 Solução 2.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuSSDOBHAVwEsc0oACAlcgB1gBMCAXGWmCgYwGf6iBzVjAJsKAOxgokAOjBgAwjFEckRFlgDK8KEg5k+acvSTkUAS5b0YOGWACqTIgiL00RrBCRQUq47wBmnkiiTLjkfuzoOIbGzI5EAF5k5KySOCgp5jCWNuqo5CQ4MBqeRAaiOrg4AIdQRKwctUlmFlbkOEg0ZK5WMiDAshwIaDhR0FnMrADesuSz5HAEOLpQABQcWfxF5KJUcJ4AlBjkAG4wzgDcYHPzi8sr4pJHOEy1onyHJ2f0l1dzC0tkFbHNAIdhHHYoPYUAA+bReRDeH1OznI02u13WokKyCkoL4KwABgAhW5oUSWI4AEkmwNBUAAvgT9pdrvSwGywJjnrQGBNyABebZIADu5DGjBYK2Zsjo4xYUn+dwAjAAGJXS2USmAK0mrABEADkYCE4DAYABrPXMoA
 
 ## 18. Parâmetros opcionais em métodos
+
+### Link do Playground
+
+Solução 1.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMBRAdgNwEs0oACAV3VJSVwGc0BzVUgYxhVJnNLpYBMkdAC6FcaYQEOohGADowYAMIxcrJIWEwsEEgCOaw2HS4AHVrPGE6CsAFVRCQvzSCdSKCk1JSAR3I+gsIeXuL8MCYkjJS0Wia4AMcwvEgAVmic8DKMEgDPMhG2AMos1nTaYCUyaKS4SOp0dNKybNVk3EbJKACXWuEKIMCKrAhojaQAsrQMzJwA3oqkS6S0RCQAFMEAHloYvEZijAA0pIIiYhIksgD8eyIyuIwAlHv4MM6kC2DLP6SEAGakdZnUTiYRXGBPT7fX6w9j0GDIOQIGCMdYAAwAJHNtloAL6kUwkGrYkEXcEFPHop4AbhhsIJSAQfGhsLhqnKSJRaNxkLpbNIeMWyyFYFF8JE1GmTBYAF5akgAO6TaWzda0xQ0egylByVbEKDrABEAHkEJIjRqtTNUHqCAbjWaLScjUoSCi6JaaUA
+
+Solução 2.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMBhNATNAZwBco0oACAVxQrQSoDsYKBjGW4pZAMxkaQUYAB1YBLfvQB0YHP1ZIxxGFgjkARyiSkYhIaImM0YwjLABVYmIRiCeJKqRQUSwWMZ9n5OsKRG9uhR2gXgmwvwAtwBuiqayAMqoFCaEKmAA8hRcvPyChE5iaEJwUGIA5mjEAM+lMDIgwLKsCER6uAQksBQA3rIU-Wz4RKTkABTMWhgUne5lADRZ3Eh8AgD8UzOMZQCUU1Ewtj19AyfsjKnIUggwZeMcSNsA3Mcn-WI8FKPZy7nbR68Atj8C5IK43L5LFYPZ6AigAXxe8NkCLAZxIgw6OgoAF4KAIAO4UdrDWCjJ5NIadOqsSkjKCjABEAEEjAzyTTMbApBySWMGRAkHhYAyFgyAJwSiUAWklYrZjyAA
+
+## 19. Parâmetros padrão
+
+### Link do Playground
+
+Solução 1.
+
+Solução 2.
+
+## 20. Herança simples
+
+### Link do Playground
+
+Solução 1.
+
+Solução 2.
+
+## 21. Parâmetros padrão
+
+### Link do Playground
+
+Solução 1.
+
+Solução 2.
+
+## 22. Tratamento de exceções (throw, try, catch)
+
+### Link do Playground
+
+Solução 1.
+
+Solução 2.
+
+## 23. Classes e herança de classes de erro
 
 ### Link do Playground
 
