@@ -3,284 +3,67 @@
 ## 1. Classes e Objetos
 
 ### Link do Playground
+Solução 1.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMAlJAHKJAZyQDsAXNKAAgFd1q9iiY1qBjGFa0rpa-gEsAJmmFIAdGDABhGKXZJB5GFhkI0REkQHUA8nABWSFUSlgAquUEIRYpFghIoKZf3ZRBVagDcAh56ajMysOoS01rYAXmikwjDUbCjEDMTkUBG0UGjmAMqo1IJaqmD5gTxIiloBggkeXjT+njA68Mam1CR4VGIt1OiktGgIyRSSYCDA0uwaWtROxWwA3mDUazx8GJ3pgqQA5gDcq+t24luDKHDORwC+0-JE5MGLAIzUALwVAO7zIWgAFABKI5MV4SXjJD7UABEAEFSGhoSC-i8JKd+J8AEwABiOYE4pBYyAkCBge3+oJYaBewKAA
 
-https://www.typescriptlang.org/play/?ssl=6&ssc=1&pln=1&pc=1#code/PTAECkFcGcBcEsBm8DGBDBA3NAuAUCKAJIB2caJK8aA5wMcD2oAJgKagMBGAVq7A9ALBS5StQBOoaPADmJJKjSgU4iaEgBbDjz5MlABzTiEktuo1KUAGzTRorAHRCAgspt32iSGIYlLDDSZNAxsSWCUzYOVbNCdCV2tbexZWZBJ2FACgi1B9VjsGCNZMdntxJ0S7UAAFfOhC0ABvPFBW0BIA1hwpWFUSGQBuPBa2zLJeyBR+cQAKDo0unr6ZAEomkba22AALeGgHefYAXnbOoc2AXzwr4ZAAUThxSFhIcTRmBjwrPlOF0BOAEQAWSM1ABQ2+sCkaCsH3+oAAjAAGFFDPBeSgIXwpfQCeDhWbYKwMcTdEiaTiscRrZqbaAwuEAahORJJQxubFx0gJMwArCiVkMQNVxFxvhZusltgxICVJJgAIeqWzKXzhaAAGlAmAYKAAV7lxKwqPTVWFRTZJBpIPiVdhVAqSns4mAhEJQHggA
-
-### Justificativa
-
-Classes e objetos permitem representar entidades do mundo real de forma organizada. Ao invés de trabalhar com variáveis e funções separadas, podemos agrupar dados e comportamentos em uma única estrutura.
-
-### Solução 1
-
-```ts
-class Aluno {
-    nome: string;
-
-    constructor(nome: string) {
-        this.nome = nome;
-    }
-}
-
-const aluno = new Aluno("João");
-console.log(aluno.nome);
-```
-
-### Solução 2
-
-```ts
-// Procedural
-let nome = "João";
-
-function mostrarNome(nome: string) {
-    console.log(nome);
-}
-
-mostrarNome(nome);
-
-// Orientação a Objetos
-class Aluno {
-    constructor(public nome: string) {}
-}
-
-const aluno = new Aluno("João");
-console.log(aluno.nome);
-```
-
----
+Solução 2.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMAlJAHKJAZyQDsAXNKAAgBMBLAMyUIuOrVPvXqIDowYAMIxSAYyT1yMLEIRoiJItSTUA8nABWSaf0EBVcvQT1aaWkiwAVGLRjL7HLj2UkA5gFdU1GNRTEUX0CLBBgBMABlb14iGWFzNCduNARqAiQxXip6RJIaMSgcu2oxGECfLR1felILPDILNgEQYEExeUVqAEFnFOoAbzBqYZUieszLaiJyQtI3AG4hkfrYjGpSDxQ4FkWAXzbRaZK0MQALGChYagBedaQAd27ehAAKAEpFsRPzy7DicfoqluACIhN8LrBgZ9wb8+CtfLcAIwADkWYFKpCObjQ0hud0ePWSrw+YGx0j4-wygLxwIA4jiYFDSQy4cQEdQAKxojGxZB8UJuF5fM4QmAknkwPkCl5ksXzIA
 
 ## 2. Atributos e Métodos
 
 ### Link do Playground
+Solução 1.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMBVdACAYxgDsAXNPONYggQ6gEsKAHKJAhgZwrSnQC8kxXnm4IAJjDxI8zJHwakGUPOKTMAz50UxOAOjBgAwiQJIdWAIKlGcAK6ld0vAFkAl48n7D2JQgbiaGpYAPKcqkFOMmjhaADnAK9I4QBmDARoKHgAVnZkugZgAMqoeFycMFapeYnJsmwc3IyZeA1IcPJ4UvDZSI546MR2aAgoQqRIBiDAhgQIMeEmZBQA3mB4G6IjkngAvHgADADchpuq6rqKvAAUAG4jMFAYeEMoHVAAlHhrZ2ekABZcPRiHYAan29wQjxOZwAvmB4WAiMROKRCCRyHsXkgAO54Jbka4fE5IjFoPRqZiXchQa4AZgOB2JsxIFWQeihAHNrsjyMDtjBiUA
 
-Cole aqui o link compartilhável do TypeScript Playground.
-
-### Justificativa
-
-Atributos armazenam informações sobre um objeto e métodos definem comportamentos relacionados a ele.
-
-### Solução 1
-
-```ts
-class Conta {
-    saldo = 100;
-
-    sacar(valor: number) {
-        this.saldo -= valor;
-    }
-}
-```
-
-### Solução 2
-
-```ts
-class Carro {
-    modelo = "Civic";
-
-    ligar() {
-        console.log("Carro ligado");
-    }
-}
-```
-
----
+Solução 2
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMBhGA7AF1gTSgAIA3JBGAYwEsATNRpM1sgVxTNtNgB0YHPlpJ6BGFgCCRenE6SAzmTYBZAJeTGMJULABVAvQRMWSLAHkyKLTB1k0CAkihp29KEgJoUSQmwwqko+Dg7wAFbeMPoAyqhk9EpKUmDxUPTueEhiyQCHGUFOLm7kQRROMOToeJxOfgFCIMDCtCTJZNj8QQDeYGQDlNR0ZhwAvGQADADcwoOOYsilABQAlGR98-MEABZJAlQ0DMwcANQTAIwz-YMAvmD3YLT4IbzdZBPZAO6d3WuzT26AjQi1cpH+gKgghB1DBUAhTxeMGQAhoAHNlnwoTFDiMTkhVtMgA
 
 ## 3. Construtores (constructor)
 
 ### Link do Playground
 
-Cole aqui o link compartilhável do TypeScript Playground.
+Solução 1.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMBhKBLNKAAjQQFcA7GAZyICsBDogYxhSOqTNoBM0eaAOjA4YFZkjwAXGFmxjqUqGWYyowsAFUpeBHj48kWAKIA3aWhb5CReHSQzaecWwAOyRxoDKqInmrUsmAA8rRoSnhwZI5ErlBIzP6EBOycxHFISOIAFvo0RGTsrjDEhcIgwCLMCGgBRACC5FREAN5gRB0sCkoqagAU7Z1DrmSIeMxEVChGHBEUAOYANINDHSNjE1RSmJOFcEhQK0QAlK0AvmAXYKwUiiRNMEQAvJNIAO4ND30ARNiECDRvosiAAOY4AbiqChgyEEAPmfVIlBgEKAA
 
-### Justificativa
-
-Construtores garantem que um objeto seja criado já com os dados necessários para funcionar corretamente.
-
-### Solução 1
-
-```ts
-class Pessoa {
-    constructor(public nome: string) {}
-}
-
-const pessoa = new Pessoa("Maria");
-```
-
-### Solução 2
-
-```ts
-class Produto {
-    constructor(
-        public nome: string,
-        public preco: number
-    ) {}
-}
-```
-
----
+Solução 2
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMBhKBLNKAAgAdYATAVwBcYBnIgYxhVKiQHOYi8A7PRgQQA6MDhi9GSPLSzYJdalEqNaUUWACq1PAjzk05JFgDyDA+XpF4+AOZpqAZ-xW6AY+58AZjCjpLDLxoTPhoHB4aAMqoPHR0MKbWcABWSLSkMEahRF4ChER0Md6+6BwAr0gMeCgkvtRovNSVoiDAYowIaHFE0Jk03ADeYEQjTApKKmoAFMOjcySUiAJEvCzGBUp8tgA0s3MjC0uMbEjMGCuUKHBIUHtEAJREAwC+YK9gzLyKbH3pALwrJAAdx6FH6UwARAA5GBNOAwGAAawh2yIAGYAKwABix9wA3O0FDBkMIEDBbFMyL8YPigA
 
 ## 4. Instanciação de Objetos
 
 ### Link do Playground
 
-Cole aqui o link compartilhável do TypeScript Playground.
+Solução 1.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMBhKBLNKAAgDcBD-NAZyIAckqqZqi8A7AEyXs6TYBcGAOjA4YbAMZI8-GFgCSbKvzSSCAc4DHMEWACq-PAjwc0XLNjNoi8AFZJZdGIwCueIlSQuatKAGffPGdSNAQYKGFRAGVUVkY5MAAVGA5giRgUWkJDBAALQgIUGxoUBhRg01SqERBgUQkEahoIBiZrAG8wIm6idKV+KBcJWSgACloXRDwJIjYMpAwPAfYAcwBKInaAXzAdsD7lOgBGIgBeWaQAdyIW+LRRgCIAGSHqB7WAbn3xQ9oAJjOF2utzajwAsgU2Gh3l9vkoYMghGEVuMjkI5qVPnCmIjkeM-uj5p8gA
 
-### Justificativa
-
-A instanciação cria objetos concretos a partir de uma classe, permitindo que cada objeto tenha seus próprios dados.
-
-### Solução 1
-
-```ts
-class Cachorro {}
-
-const dog = new Cachorro();
-```
-
-### Solução 2
-
-```ts
-class Livro {
-    constructor(public titulo: string) {}
-}
-
-const livro = new Livro("Dom Casmurro");
-```
-
----
+Solução 2.
+https://www.typescriptlang.org/play/?#code/PQKgUACgTg9gRgGwKYFsCGAuMBhKBLNKAAgDcBD-NAZyIQCOUAHNAE2oDowcYA7AYyR4ALjCwBJHlSFp+BAOcBjmJzABVIXgR42LJFmys0ReACskIouh5CAlyiJUkAVyKMoAZ7d4YRJFNbKXADKqER4VFSiYCGURCx4AGYAt3yaRHy8QrAIhOmGtAzMbGE88STaTmgIKEjWSJwgwFx8ORFEADJoTPkA3mBEA7R4AOb5ALxECVWOANxgAL7NvFIOVUYTPEgA7h1dRWgAFACUcxmSQkQAjpVQFhvbu91sx3NgVGvsWqPFE1lOSK8zpFkJ8YMMDu8cp8RoYTmAgTAQQgwQdroQRNDvmgTkA
 
 ## 5. Modificadores de Acesso (public, private, protected)
 
 ### Link do Playground
 
-Cole aqui o link compartilhável do TypeScript Playground.
+Solução 1.
 
-### Justificativa
-
-Permitem controlar quem pode acessar determinadas propriedades e métodos, aumentando a segurança do código.
-
-### Solução 1
-
-```ts
-class Conta {
-    private saldo = 1000;
-
-    consultarSaldo() {
-        return this.saldo;
-    }
-}
-```
-
-### Solução 2
-
-```ts
-class Funcionario {
-    protected salario = 3000;
-}
-
-class Gerente extends Funcionario {
-    mostrarSalario() {
-        console.log(this.salario);
-    }
-}
-```
-
----
+Solução 2.
 
 ## 6. Propriedades Somente Leitura (readonly)
 
 ### Link do Playground
 
-Cole aqui o link compartilhável do TypeScript Playground.
+Solução 1.
 
-### Justificativa
+Solução 2.
 
-Garantem que determinados valores não sejam alterados após a criação do objeto.
-
-### Solução 1
-
-```ts
-class Usuario {
-    readonly cpf: string;
-
-    constructor(cpf: string) {
-        this.cpf = cpf;
-    }
-}
-```
-
-### Solução 2
-
-```ts
-class Produto {
-    constructor(
-        readonly codigo: number
-    ) {}
-}
-```
-
----
 
 ## 7. Métodos Estáticos (static)
 
 ### Link do Playground
 
-Cole aqui o link compartilhável do TypeScript Playground.
+Solução 1.
 
-### Justificativa
-
-Métodos estáticos pertencem à classe e não a objetos específicos.
-
-### Solução 1
-
-```ts
-class Matematica {
-    static somar(a: number, b: number) {
-        return a + b;
-    }
-}
-
-console.log(Matematica.somar(2, 3));
-```
-
-### Solução 2
-
-```ts
-class Conversor {
-    static kmParaM(km: number) {
-        return km * 1000;
-    }
-}
-```
-
----
+Solução 2.
 
 ## 8. Propriedades Estáticas (static)
 
 ### Link do Playground
 
-Cole aqui o link compartilhável do TypeScript Playground.
-
-### Justificativa
-
-Permitem compartilhar informações entre todos os objetos da mesma classe.
-
-### Solução 1
-
-```ts
-class Sistema {
-    static versao = "1.0";
-}
-
-console.log(Sistema.versao);
-```
-
-### Solução 2
-
-```ts
-class Contador {
-    static total = 0;
-
-    constructor() {
-        Contador.total++;
-    }
-}
-```
